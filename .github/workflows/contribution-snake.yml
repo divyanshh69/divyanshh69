@@ -1,0 +1,58 @@
+# Generates a personalized GitHub contribution "snake" animation
+# from your commit history and publishes it to the `output` branch.
+#
+# Why this works without secrets:
+#   - The built-in GITHUB_TOKEN (auto-issued, short-lived) is used for both
+#     reading the contribution graph and pushing the generated files.
+#   - No personal access token is stored or committed anywhere.
+#   - Permissions are scoped to the minimum needed: `contents: write`.
+#
+# To enable it:
+#   1. Commit this file to `.github/workflows/` on the default branch.
+#   2. Open the repo's "Actions" tab and click "I understand my workflows,
+#      go ahead and enable them" (GitHub shows a banner).
+#   3. Run it once manually via Actions → "Generate Contribution Snake" →
+#      "Run workflow" so the `output` branch is created immediately.
+#   4. Afterwards it re-runs automatically every day (cron: 00:00 UTC).
+#
+# The README references:
+#   https://raw.githubusercontent.com/divyanshh69/divyanshh69/output/github-contribution-grid-snake-dark.svg
+
+name: Generate Contribution Snake
+
+"on":
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: false
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate the snake (SVG + GIF, light & dark)
+        uses: Platane/snk@v3
+        with:
+          github_user_name: divyanshh69
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.gif
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish generated files to the "output" branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
