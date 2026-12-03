@@ -14,15 +14,15 @@
   <text x="96" y="392" font-size="48" font-weight="600" fill="#15140F">The Editorial Engineer</text>
   <text x="96" y="452" font-size="40" fill="#5B574E" font-style="italic">“Turning ideas into software.”</text>
   <text x="96" y="526" font-size="26" font-weight="600" fill="#15140F">B.Tech CSE — Medi-Caps University, Indore</text>
-  <text x="96" y="560" font-size="20" fill="#5B574E">Full-Stack · Desktop Applications</text>
+  <text x="96" y="560" font-size="22" fill="#5B574E">Full-Stack · Desktop Applications</text>
   <text x="96" y="594" font-size="15" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="3">STACK</text>
-  <rect x="96" y="606" width="300" height="48" rx="8" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.2"/><text x="246.0" y="631" font-size="22" text-anchor="middle" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">JavaScript ·</text>
+  <rect x="96" y="606" width="300" height="56" rx="8" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.2"/><text x="246.0" y="631" font-size="22" text-anchor="middle" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">JavaScript ·</text>
   <text x="246.0" y="653" font-size="22" text-anchor="middle" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">TypeScript</text>
-  <rect x="372" y="606" width="260" height="48" rx="8" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.2"/><text x="502.0" y="636" font-size="22" text-anchor="middle" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Python · C++</text>
+  <rect x="412" y="606" width="260" height="48" rx="8" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.2"/><text x="542.0" y="636" font-size="22" text-anchor="middle" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Python · C++</text>
   <rect x="96" y="666" width="250" height="48" rx="8" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.2"/><text x="221.0" y="696" font-size="22" text-anchor="middle" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">React</text>
   <rect x="362" y="666" width="294" height="48" rx="8" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.2"/><text x="509.0" y="696" font-size="22" text-anchor="middle" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Node.js · Express</text>
   <rect x="840" y="150" width="448" height="550" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.6"/>
-  <text x="872" y="192" font-size="16" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="3">SPECIMEN — ENGINEER</text>
+  <text x="872" y="192" font-size="22" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="3">SPECIMEN — ENGINEER</text>
   <line x1="872" y1="206" x2="1256" y2="206" stroke="#15140F" stroke-opacity="0.14" stroke-width="1"/>
     <rect x="900" y="250" width="200" height="56" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.35" stroke-width="1.4"/>
   <text x="1000" y="272" font-size="24" text-anchor="middle" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Client</text>
@@ -41,7 +41,10 @@
   <circle cx="1148" cy="368" r="3.5" fill="#C22914"/>
   <circle cx="1148" cy="528" r="3.5" fill="#C22914"/>
   <circle cx="1000" cy="528" r="3.5" fill="#C22914"/>
-  <line x1="872" y1="608" x2="1256" y2="608" stroke="#15140F" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="872" y1="608" x2="892" y2="608" stroke="#15140F" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="1108" y1="608" x2="1256" y2="608" stroke="#15140F" stroke-opacity="0.14" stroke-width="1"/>
   <text x="872" y="644" font-size="15" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"># build: turning ideas into software.</text>
-  <text x="1256" y="644" font-size="15" fill="#C22914" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">EDITORIAL ENGINEER</text>
+  
+  <text x="1064" y="672" font-size="22" text-anchor="middle" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">conceptual full-stack flow —</text>
+  <text x="1064" y="692" font-size="22" text-anchor="middle" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">not a project architecture.</text>
 </svg>
