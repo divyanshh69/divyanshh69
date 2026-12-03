@@ -2,8 +2,8 @@
 
 <!-- 00 · HERO — Editorial Engineer, Index 069 -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hero-dark.svg?v=6">
-  <img alt="The Editorial Engineer — Divyanshh Nayakkk, index 069 (dark theme)" src="./assets/editorial-hero-light.svg?v=6" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hero-dark.svg?v=7">
+  <img alt="The Editorial Engineer — Divyanshh Nayakkk, index 069 (dark theme)" src="./assets/editorial-hero-light.svg?v=7" width="100%">
 </picture>
 
 </div>
