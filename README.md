@@ -102,22 +102,17 @@ live on GitHub — what you see there is the source of truth.
 ## 05 · Contribution
 
 <details>
-<summary>Contribution snake — collapsible</summary>
+<summary>🐍 Contribution Snake — animated activity</summary>
 
-The snake is generated from real contribution data by a GitHub Actions workflow
-(`.github/workflows/contribution-snake.yml`), scheduled daily at 00:00 UTC,
-publishing to the `output` branch.
+<br />
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/divyanshh69/divyanshh69/output/github-contribution-grid-snake-dark.svg?v=1" alt="GitHub contribution snake animation" />
+</p>
 
-<img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/divyanshh69/divyanshh69/output/github-contribution-grid-snake-dark.svg?v=1" width="100%">
-
-</div>
-
-If the image above is blank, the workflow has not run yet: open the **Actions**
-tab → **Generate Contribution Snake** → **Run workflow** once. It then
-re-runs daily. The workflow uses only the built-in `GITHUB_TOKEN` (scoped to
-`contents: write`); no personal access tokens are committed.
+<p align="center">
+  <sub>Generated from real contribution data · Updated daily via GitHub Actions</sub>
+</p>
 
 </details>
 
