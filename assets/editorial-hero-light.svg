@@ -1,22 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
   <title>The Editorial Engineer — Divyanshh Nayakkk (light)</title>
-  <desc>Editorial index hero, light theme. Serif name lockup, 069 brand mark, role line, tagline, and terminal specimen card.</desc>
+  <desc>Editorial index hero, light theme. Two-column composition: identity and stack on the left, engineering specimen panel on the right.</desc>
   <rect width="1400" height="820" fill="#F1EDE4"/>
-  <text x="96" y="84" font-size="15" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="4">PORTFOLIO — INDEX 069</text>
-  <line x1="96" y1="100" x2="1304" y2="100" stroke="#15140F" stroke-opacity="0.18" stroke-width="1.2"/>
-  <text x="1180" y="296" font-size="150" font-weight="700" fill="#C22914" font-family="Georgia, Times New Roman, serif">069</text>
-  <text x="96" y="268" font-size="88" font-weight="600" fill="#15140F" font-family="Georgia, Times New Roman, serif" letter-spacing="-1.5">Divyanshh Nayakkk</text>
-  <rect x="96" y="300" width="520" height="3" fill="#C22914"/>
-  <text x="96" y="372" font-size="52" font-weight="600" fill="#15140F">The Editorial Engineer</text>
-  <text x="96" y="434" font-size="42" fill="#5B574E" font-style="italic">“Turning ideas into software.”</text>
-  <rect x="96" y="540" width="1208" height="220" rx="4" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.6"/>
-  <text x="128" y="586" font-size="15" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="3">TERMINAL — SPECIMEN</text>
-  <line x1="128" y1="602" x2="1176" y2="602" stroke="#15140F" stroke-opacity="0.14" stroke-width="1"/>
-  <text x="128" y="652" font-size="38" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">divyanshh69@dev:~$ </text>
-  <text x="561.2" y="652" font-size="38" fill="#C22914" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">whoami</text>
-  <text x="128" y="710" font-size="38" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Divyanshh Nayakkk — </text>
-  <text x="584.0" y="710" font-size="38" fill="#C22914" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">The Editorial Engineer</text>
-  <text x="1093.6" y="710" font-size="38" fill="#C22914" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">▊</text>
-  <text x="128" y="738" font-size="24" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"># build: turning ideas into software.</text>
-  <text x="1196" y="786" font-size="14" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">EDITORIAL ENGINEER · CSE · 2026</text>
+  <rect x="56" y="56" width="1288" height="708" fill="none" stroke="#15140F" stroke-opacity="0.22" stroke-width="1.6"/>
+  <text x="96" y="92" font-size="15" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="4">PORTFOLIO — INDEX</text>
+  <text x="1304" y="92" font-size="15" fill="#C22914" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="4" text-anchor="end">N° 069</text>
+  <line x1="96" y1="110" x2="1304" y2="110" stroke="#15140F" stroke-opacity="0.18" stroke-width="1.2"/>
+
+  <text x="96" y="210" font-size="84" font-weight="600" fill="#15140F" font-family="Georgia, Times New Roman, serif" letter-spacing="-1.5">Divyanshh</text>
+  <text x="96" y="296" font-size="84" font-weight="600" fill="#15140F" font-family="Georgia, Times New Roman, serif" letter-spacing="-1.5">Nayakkk</text>
+  <rect x="96" y="318" width="320" height="3" fill="#C22914"/>
+  <text x="96" y="392" font-size="48" font-weight="600" fill="#15140F">The Editorial Engineer</text>
+  <text x="96" y="452" font-size="40" fill="#5B574E" font-style="italic">“Turning ideas into software.”</text>
+
+  <text x="96" y="526" font-size="26" font-weight="600" fill="#15140F">B.Tech CSE — Medi-Caps University, Indore</text>
+  <text x="96" y="560" font-size="20" fill="#5B574E">Full-Stack · Desktop Applications</text>
+
+  <text x="96" y="594" font-size="15" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="3">STACK</text>
+  <rect x="96" y="606" width="260" height="48" rx="8" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.2"/><text x="226.0" y="636" font-size="22" text-anchor="middle" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">JavaScript · TypeScript</text><rect x="372" y="606" width="260" height="48" rx="8" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.2"/><text x="502.0" y="636" font-size="22" text-anchor="middle" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Python · C++</text><rect x="96" y="666" width="250" height="48" rx="8" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.2"/><text x="221.0" y="696" font-size="22" text-anchor="middle" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">React</text><rect x="362" y="666" width="294" height="48" rx="8" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.2"/><text x="509.0" y="696" font-size="22" text-anchor="middle" fill="#15140F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Node.js · Express</text>
+
+  <rect x="840" y="150" width="448" height="550" fill="#FFFFFF" fill-opacity="0.35" stroke="#15140F" stroke-opacity="0.25" stroke-width="1.6"/>
+  <text x="872" y="192" font-size="16" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="3">SPECIMEN — ENGINEER</text>
+  <line x1="872" y1="206" x2="1256" y2="206" stroke="#15140F" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="872" y="236" font-size="28" fill="#C22914" font-family="Georgia, Times New Roman, serif">01</text><text x="930" y="236" font-size="26" fill="#15140F">Full-Stack Development</text><text x="872" y="344" font-size="28" fill="#C22914" font-family="Georgia, Times New Roman, serif">02</text><text x="930" y="344" font-size="26" fill="#15140F">Desktop Applications</text><text x="872" y="452" font-size="28" fill="#C22914" font-family="Georgia, Times New Roman, serif">03</text><text x="930" y="452" font-size="26" fill="#15140F">AI &amp; Memory Systems</text>
+  <line x1="872" y1="608" x2="1256" y2="608" stroke="#15140F" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="872" y="644" font-size="15" fill="#5B574E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"># build: turning ideas into software.</text>
+  <text x="1256" y="644" font-size="15" fill="#C22914" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">EDITORIAL ENGINEER</text>
 </svg>
