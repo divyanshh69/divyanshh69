@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Technology stack — dark</title>
+  <desc>Divyanshh Nayakkk technology stack: JavaScript, TypeScript, Python, C++, React, Node.js, Express, PostgreSQL.</desc>
+
+  <rect width="1000" height="300" fill="none"/>
+
+  <!-- row 1: languages -->
+  <text x="64" y="76" font-size="18" font-weight="700" fill="#E4572E">Languages</text>
+  <g font-size="17" font-weight="600">
+    <g>
+      <rect x="220" y="52" width="136" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="242" cy="74" r="4" fill="#E4572E"/>
+      <text x="256" y="80" fill="#F1EDE4">JavaScript</text>
+    </g>
+    <g>
+      <rect x="370" y="52" width="136" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="392" cy="74" r="4" fill="#E4572E"/>
+      <text x="406" y="80" fill="#F1EDE4">TypeScript</text>
+    </g>
+    <g>
+      <rect x="520" y="52" width="120" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="542" cy="74" r="4" fill="#A8A196"/>
+      <text x="556" y="80" fill="#F1EDE4">Python</text>
+    </g>
+    <g>
+      <rect x="654" y="52" width="104" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="676" cy="74" r="4" fill="#E4572E"/>
+      <text x="690" y="80" fill="#F1EDE4">C++</text>
+    </g>
+  </g>
+
+  <!-- row 2: frontend -->
+  <text x="64" y="156" font-size="18" font-weight="700" fill="#E4572E">Frontend</text>
+  <g font-size="17" font-weight="600">
+    <g>
+      <rect x="220" y="132" width="116" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="242" cy="154" r="4" fill="#E4572E"/>
+      <text x="256" y="160" fill="#F1EDE4">React</text>
+    </g>
+  </g>
+
+  <!-- row 3: backend & data -->
+  <text x="64" y="236" font-size="18" font-weight="700" fill="#A8A196">Backend &amp; Data</text>
+  <g font-size="17" font-weight="600">
+    <g>
+      <rect x="220" y="212" width="126" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="242" cy="234" r="4" fill="#A8A196"/>
+      <text x="256" y="240" fill="#F1EDE4">Node.js</text>
+    </g>
+    <g>
+      <rect x="360" y="212" width="122" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="382" cy="234" r="4" fill="#F1EDE4"/>
+      <text x="396" y="240" fill="#F1EDE4">Express</text>
+    </g>
+    <g>
+      <rect x="496" y="212" width="148" height="44" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#64748b" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="518" cy="234" r="4" fill="#E4572E"/>
+      <text x="532" y="240" fill="#F1EDE4">PostgreSQL</text>
+    </g>
+  </g>
+</svg>

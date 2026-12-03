@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="56" viewBox="0 0 200 56" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>LinkedIn — Divyansh Nayak</title>
+  <desc>Open Divyansh Nayak's LinkedIn profile</desc>
+  <rect x="1" y="1" width="198" height="54" rx="27" fill="#F1EDE4" stroke="#15140F" stroke-opacity="0.28" stroke-width="1.5"/>
+  <text x="100" y="35" font-size="18" font-weight="700" text-anchor="middle" fill="#15140F">
+    LinkedIn
+    <tspan fill="#5B574E"> ↗</tspan>
+  </text>
+</svg>
