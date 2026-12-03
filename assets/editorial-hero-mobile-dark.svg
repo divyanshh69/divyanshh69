@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="1060" viewBox="0 0 420 1060" preserveAspectRatio="xMidYMid meet">
+  <title>Editorial Engineer — Mobile (dark)</title>
+  <desc>Mobile-optimized editorial hero, dark theme.</desc>
+  <rect width="420" height="1060" fill="#15140F"/>
+  <text x="330" y="160" font-size="150" font-weight="700" fill="#F1EDE4" fill-opacity="0.05" font-family="Georgia, Times New Roman, serif">069</text>
+  <text x="24" y="56" font-size="15" fill="#A8A196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="3">PORTFOLIO — INDEX</text>
+  <text x="396" y="56" font-size="15" fill="#E4572E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">N° 069</text>
+  <line x1="24" y1="72" x2="396" y2="72" stroke="#F1EDE4" stroke-opacity="0.18" stroke-width="1.2"/>
+  <text x="24" y="176" font-size="52" font-weight="600" fill="#F1EDE4" font-family="Georgia, Times New Roman, serif" letter-spacing="-1">Divyanshh</text>
+  <text x="24" y="244" font-size="52" font-weight="600" fill="#F1EDE4" font-family="Georgia, Times New Roman, serif" letter-spacing="-1">Nayakkk</text>
+  <rect x="24" y="260" width="200" height="3" fill="#E4572E"/>
+  <text x="24" y="320" font-size="30" font-weight="600" fill="#F1EDE4">The Editorial Engineer</text>
+  <text x="24" y="364" font-size="22" fill="#A8A196" font-style="italic">“Turning ideas into software.”</text>
+  <text x="24" y="416" font-size="18" font-weight="600" fill="#F1EDE4">B.Tech CSE — Medi-Caps University, Indore</text>
+  <text x="24" y="446" font-size="15" fill="#A8A196">Full-Stack · Desktop Applications</text>
+  <text x="24" y="494" font-size="15" fill="#A8A196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="3">STACK</text>
+  <rect x="24" y="520" width="176" height="46" rx="9" fill="#F1EDE4" fill-opacity="0.04" stroke="#F1EDE4" stroke-opacity="0.28" stroke-width="1.3"/><text x="112.0" y="541" font-size="17" text-anchor="middle" fill="#F1EDE4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">JavaScript ·</text>
+  <text x="112.0" y="561" font-size="17" text-anchor="middle" fill="#F1EDE4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">TypeScript</text>
+  <rect x="212" y="520" width="176" height="46" rx="9" fill="#F1EDE4" fill-opacity="0.04" stroke="#F1EDE4" stroke-opacity="0.28" stroke-width="1.3"/><text x="300.0" y="549" font-size="17" text-anchor="middle" fill="#F1EDE4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Python · C++</text>
+  <rect x="24" y="578" width="132" height="46" rx="9" fill="#F1EDE4" fill-opacity="0.04" stroke="#F1EDE4" stroke-opacity="0.28" stroke-width="1.3"/><text x="90.0" y="607" font-size="17" text-anchor="middle" fill="#F1EDE4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">React</text>
+  <rect x="168" y="578" width="220" height="46" rx="9" fill="#F1EDE4" fill-opacity="0.04" stroke="#F1EDE4" stroke-opacity="0.28" stroke-width="1.3"/><text x="278.0" y="607" font-size="17" text-anchor="middle" fill="#F1EDE4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Node.js · Express</text>
+  
+  <line x1="24" y1="648" x2="396" y2="648" stroke="#F1EDE4" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="24" y="676" font-size="15" fill="#A8A196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="3">SYSTEM</text>
+  <rect x="100" y="690" width="220" height="54" fill="#F1EDE4" fill-opacity="0.04" stroke="#F1EDE4" stroke-opacity="0.32" stroke-width="1.4"/><text x="210" y="723" font-size="17" text-anchor="middle" fill="#F1EDE4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Client · React</text>
+  <rect x="100" y="800" width="220" height="54" fill="#F1EDE4" fill-opacity="0.04" stroke="#F1EDE4" stroke-opacity="0.32" stroke-width="1.4"/><text x="210" y="821" font-size="17" text-anchor="middle" fill="#F1EDE4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">API · Node.js</text>
+  <text x="210" y="841" font-size="17" text-anchor="middle" fill="#F1EDE4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Express</text>
+  <rect x="100" y="910" width="220" height="54" fill="#F1EDE4" fill-opacity="0.04" stroke="#F1EDE4" stroke-opacity="0.32" stroke-width="1.4"/><text x="210" y="943" font-size="17" text-anchor="middle" fill="#F1EDE4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Data · PostgreSQL</text>
+  
+    <line x1="210" y1="744" x2="210" y2="792" stroke="#F1EDE4" stroke-opacity="0.55" stroke-width="1.6"/>
+  <polygon points="210,786 203,776 217,776" fill="#F1EDE4"/>
+  <line x1="210" y1="854" x2="210" y2="902" stroke="#F1EDE4" stroke-opacity="0.55" stroke-width="1.6"/>
+  <polygon points="210,896 203,886 217,886" fill="#F1EDE4"/>
+  <text x="24" y="996" font-size="15" fill="#A8A196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"># build: turning ideas into software.</text>
+  <text x="396" y="1022" font-size="15" fill="#E4572E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">EDITORIAL ENGINEER</text>
+</svg>
