@@ -57,14 +57,14 @@ things that feel alive.
 ## 02 · Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg?v=4">
-  <img alt="Technology stack: JavaScript, TypeScript, Python, C++, React, Node.js, Express, PostgreSQL" src="./assets/tech-stack-light.svg?v=4" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg?v=5">
+  <img alt="Technology stack: JavaScript, TypeScript, Python, C++, React, Node.js, Express.js, PostgreSQL" src="./assets/tech-stack-light.svg?v=5" width="100%">
 </picture>
 
 **Languages:** JavaScript · TypeScript · Python · C++ <br>
 **Frontend:** React <br>
-**Backend & Data:** Node.js · Express · PostgreSQL <br>
-**Tools:** Git · GitHub · VS Code · Docker · Figma
+**Backend:** Node.js · Express.js <br>
+**Database:** PostgreSQL
 
 ---
 
