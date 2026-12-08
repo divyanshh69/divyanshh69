@@ -1,5 +1,17 @@
 <div align="center">
 
+<!-- Index 069 Banner -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/index-069-banner-dark.svg">
+  <img alt="Divyanshh Nayakkk — The Editorial Engineer | Index 069" src="./assets/index-069-banner-light.svg" width="100%">
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
 <!-- 00 · HERO — Editorial Engineer, Index 069 -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hero-dark.svg?v=9">
@@ -23,6 +35,14 @@ things that feel alive.
 - Open to **Software Engineering**, **Full-Stack Development**, and **Desktop Application** internships.
 
 <div align="center">
+
+<!-- Developer ID Card — Index 069 -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/index-069-id-card-dark.svg">
+  <img alt="Developer ID Card — Divyanshh Nayakkk | Index 069" src="./assets/index-069-id-card-light.svg" width="560">
+</picture>
+
+<br>
 
 <!-- Character colophon (ID badge, reduced) -->
 <img alt="Developer ID badge colophon for Divyanshh Nayakkk" src="./assets/developer-badge.svg?v=4" width="180">

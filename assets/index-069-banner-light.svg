@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 560" width="1400" height="560" role="img" aria-label="Divyanshh Nayakkk — The Editorial Engineer | Index 069 (Light Theme)">
+  <style>
+    :root {
+      --paper: #F1EDE4;
+      --ink: #15140F;
+      --graphite: #5B574E;
+      --vermilion: #C22914;
+    }
+    .serif-display {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      fill: var(--ink);
+      letter-spacing: 0.02em;
+    }
+    .mono-bold {
+      font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-weight: 700;
+      fill: var(--ink);
+      letter-spacing: 0.07em;
+    }
+    .mono-badge {
+      font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-weight: 700;
+      fill: var(--paper);
+      letter-spacing: 0.09em;
+    }
+    .mono-sub {
+      font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-weight: 400;
+      fill: var(--graphite);
+      letter-spacing: 0.01em;
+    }
+    .rule-outer {
+      stroke: var(--ink);
+      stroke-width: 2;
+      fill: none;
+    }
+    .rule-inner {
+      stroke: var(--ink);
+      stroke-width: 1.5;
+      fill: none;
+    }
+  </style>
+
+  <rect x="0" y="0" width="1400" height="560" fill="var(--paper)" />
+
+  <rect x="120" y="60" width="1160" height="440" class="rule-outer" />
+  <rect x="120" y="60" width="16" height="440" fill="var(--vermilion)" />
+  <line x1="716" y1="60" x2="716" y2="500" class="rule-inner" />
+  <line x1="716" y1="280" x2="1280" y2="280" class="rule-inner" />
+
+  <text x="172" y="256" font-size="66" text-anchor="start" class="serif-display">DIVYANSHH</text>
+  <text x="172" y="340" font-size="66" text-anchor="start" class="serif-display">NAYAKKK</text>
+
+  <text x="748" y="177" font-size="22" text-anchor="start" class="mono-bold">THE EDITORIAL ENGINEER</text>
+  <rect x="1104" y="146" width="144" height="48" fill="var(--vermilion)" />
+  <text x="1176" y="177" font-size="19" text-anchor="middle" class="mono-badge">INDEX 069</text>
+
+  <text x="748" y="370" font-size="22" text-anchor="start" class="mono-sub">Computer Science Student |</text>
+  <text x="748" y="406" font-size="20" text-anchor="start" class="mono-sub">Full-Stack &amp; Desktop Application Developer</text>
+</svg>
