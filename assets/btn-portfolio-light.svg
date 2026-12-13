@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 52" width="180" height="52" role="img" aria-label="Portfolio — divyansh-portfolio-dusky.vercel.app">
+  <title>Portfolio (light)</title>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="178.5" height="50.5" rx="25.25" fill="#FFFFFF" stroke="#D3DBE8" stroke-width="1.5" />
+  <g transform="translate(26, 16)">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8B6CFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
+  </g>
+  <text x="58" y="32" class="t" font-size="15" font-weight="600" fill="#0E1A2E">Portfolio</text>
+</svg>

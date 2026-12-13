@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Selected private work — MetroFlow-MAC, DotCanvas, Recall AI, MadhuCare AI (all private, available on request).">
+  <title>Selected Private Work (dark)</title>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  
+  <g>
+    <rect x="7" y="14" width="210" height="172" rx="16" fill="#0f1824" stroke="#223149" stroke-width="1" />
+    <rect x="7" y="14" width="210" height="3" rx="1.5" fill="#8B6CFF" opacity="0.85" />
+    <rect x="25" y="34" width="28" height="28" rx="8" fill="#142033" stroke="#223149" stroke-width="1" />
+    <svg x="32" y="41" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8FA1BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+    </svg>
+    <text x="25" y="88" class="t" font-size="16" font-weight="700" fill="#E8EEF8">MetroFlow-MAC</text>
+    <text x="25" y="111" class="t" font-size="12.5" fill="#8FA1BD">macOS desktop audio app</text>
+    <text x="25" y="129" class="t" font-size="12.5" fill="#8FA1BD">for focused listening</text>
+    <rect x="25" y="148" width="128" height="22" rx="11" fill="#142033" stroke="#223149" stroke-width="1" />
+    <text x="89" y="163" class="t" font-size="11" font-weight="600" fill="#8FA1BD" text-anchor="middle">Private, on request</text>
+  </g>
+  <g>
+    <rect x="233" y="14" width="210" height="172" rx="16" fill="#0f1824" stroke="#223149" stroke-width="1" />
+    <rect x="233" y="14" width="210" height="3" rx="1.5" fill="#5B8CFF" opacity="0.85" />
+    <rect x="251" y="34" width="28" height="28" rx="8" fill="#142033" stroke="#223149" stroke-width="1" />
+    <svg x="258" y="41" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8FA1BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+    </svg>
+    <text x="251" y="88" class="t" font-size="16" font-weight="700" fill="#E8EEF8">DotCanvas</text>
+    <text x="251" y="111" class="t" font-size="12.5" fill="#8FA1BD">Pointillism gallery built</text>
+    <text x="251" y="129" class="t" font-size="12.5" fill="#8FA1BD">with React &amp; TypeScript</text>
+    <rect x="251" y="148" width="128" height="22" rx="11" fill="#142033" stroke="#223149" stroke-width="1" />
+    <text x="315" y="163" class="t" font-size="11" font-weight="600" fill="#8FA1BD" text-anchor="middle">Private, on request</text>
+  </g>
+  <g>
+    <rect x="459" y="14" width="210" height="172" rx="16" fill="#0f1824" stroke="#223149" stroke-width="1" />
+    <rect x="459" y="14" width="210" height="3" rx="1.5" fill="#38BDF8" opacity="0.85" />
+    <rect x="477" y="34" width="28" height="28" rx="8" fill="#142033" stroke="#223149" stroke-width="1" />
+    <svg x="484" y="41" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8FA1BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+    </svg>
+    <text x="477" y="88" class="t" font-size="16" font-weight="700" fill="#E8EEF8">Recall AI</text>
+    <text x="477" y="111" class="t" font-size="12.5" fill="#8FA1BD">AI memory &amp; retrieval</text>
+    <text x="477" y="129" class="t" font-size="12.5" fill="#8FA1BD">research side project</text>
+    <rect x="477" y="148" width="128" height="22" rx="11" fill="#142033" stroke="#223149" stroke-width="1" />
+    <text x="541" y="163" class="t" font-size="11" font-weight="600" fill="#8FA1BD" text-anchor="middle">Private, on request</text>
+  </g>
+  <g>
+    <rect x="685" y="14" width="210" height="172" rx="16" fill="#0f1824" stroke="#223149" stroke-width="1" />
+    <rect x="685" y="14" width="210" height="3" rx="1.5" fill="#F472B6" opacity="0.85" />
+    <rect x="703" y="34" width="28" height="28" rx="8" fill="#142033" stroke="#223149" stroke-width="1" />
+    <svg x="710" y="41" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8FA1BD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+    </svg>
+    <text x="703" y="88" class="t" font-size="16" font-weight="700" fill="#E8EEF8">MadhuCare AI</text>
+    <text x="703" y="111" class="t" font-size="12.5" fill="#8FA1BD">SIH 2026 rural healthcare</text>
+    <text x="703" y="129" class="t" font-size="12.5" fill="#8FA1BD">early screening concept</text>
+    <rect x="703" y="148" width="128" height="22" rx="11" fill="#142033" stroke="#223149" stroke-width="1" />
+    <text x="767" y="163" class="t" font-size="11" font-weight="600" fill="#8FA1BD" text-anchor="middle">Private, on request</text>
+  </g>
+</svg>

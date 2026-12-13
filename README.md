@@ -1,130 +1,128 @@
 <div align="center">
 
-<!-- Index 069 Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/index-069-banner-dark.svg">
-  <img alt="Divyanshh Nayakkk — The Editorial Engineer | Index 069" src="./assets/index-069-banner-light.svg" width="100%">
-</picture>
+<img src="./assets/hero.svg?v=2" width="100%" alt="Divyansh Nayak — Full Stack Developer, B.Tech CSE, Medi-Caps University, Indore. Open to internships: Software Engineering, Full-Stack, Desktop apps." />
 
 </div>
 
----
+I'm **Divyansh Nayak**, a second-year B.Tech Computer Science & Engineering student at Medi-Caps University in Indore, India. I build full-stack web applications and desktop software, and I care about clean code, thoughtful UX, and developer tooling that holds up over time.
+
+**Open to internships** in Software Engineering, Full-Stack Development, and Desktop Application development — connect via [LinkedIn](https://www.linkedin.com/in/divyansh-nayak-703390370/), [divyanshnayak713@gmail.com](mailto:divyanshnayak713@gmail.com), or my [Portfolio](https://divyansh-portfolio-dusky.vercel.app).
+
+<img src="./assets/divider.svg?v=2" width="100%" alt="" />
+
+## About
 
 <div align="center">
 
-<!-- 00 · HERO — Editorial Engineer, Index 069 -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hero-dark.svg?v=9">
-  <img alt="The Editorial Engineer — Divyanshh Nayakkk, index 069" src="./assets/editorial-hero-light.svg?v=9" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/id-card-dark.svg?v=2" />
+  <img src="./assets/id-card-light.svg?v=2" width="620" alt="Developer ID Card — Divyansh Nayak, Full-Stack & Desktop Application Developer, Index 069. Computer Science Engineering, Medi-Caps University, Indore, India, github.com/divyanshh69." />
 </picture>
 
 </div>
 
----
+- Build full-stack web apps with TypeScript, React, Node.js, Express.js, Prisma, and PostgreSQL.
+- Work on desktop applications alongside web development.
+- Explore AI-powered memory and information-retrieval systems and modern app architecture.
+- Aim for practical, readable software rather than over-engineered demos.
 
-## 01 · About
+**Interests:** Productivity tools · Music and audio apps · Technology and AI · Fitness and health · Spirituality and mindfulness · Travel · Books and self-improvement
 
-I'm **Divyanshh Nayakkk** — a second-year **B.Tech Computer Science &
-Engineering** student at **Medi-Caps University, Indore**, who loves building
-things that feel alive.
+## Now
 
-- I build **full-stack web apps** and **desktop applications** end-to-end.
-- I'm currently exploring **AI-powered memory and retrieval systems** and modern app architecture.
-- My focus: turning practical ideas into clean, working software.
-- I care about **developer tooling, thoughtful UX, and reliable code**.
-- Open to **Software Engineering**, **Full-Stack Development**, and **Desktop Application** internships.
+- Exploring AI-powered memory and retrieval systems through ongoing research prototypes.
+- Developing a healthcare concept for Smart India Hackathon 2026 aimed at early screening and rural healthcare access.
+- Growing my full-stack projects with a focus on reliable, well-structured code.
+
+<img src="./assets/divider.svg?v=2" width="100%" alt="" />
+
+## Tech stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=2" />
+  <img src="./assets/stack-light.svg?v=2" width="100%" alt="Tech stack — Languages: JavaScript, TypeScript, Python, C++. Frontend: React, Tailwind CSS. Backend: Node.js, Express.js, Prisma. Database: PostgreSQL. Tools: Git, GitHub, VS Code." />
+</picture>
+
+**Languages:** JavaScript · TypeScript · Python · C++ <br />
+**Frontend:** React · Tailwind CSS <br />
+**Backend:** Node.js · Express.js · Prisma <br />
+**Database:** PostgreSQL <br />
+**Tools:** Git · GitHub · VS Code
+
+<img src="./assets/divider.svg?v=2" width="100%" alt="" />
+
+## Projects
+
+Public repositories are listed first so you can inspect the code directly.
 
 <div align="center">
 
-<!-- Developer ID Card — Index 069 -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/index-069-id-card-dark.svg">
-  <img alt="Developer ID Card — Divyanshh Nayakkk | Index 069" src="./assets/index-069-id-card-light.svg" width="560">
-</picture>
-
-<br>
-
-<!-- Character colophon (ID badge, reduced) -->
-<img alt="Developer ID badge colophon for Divyanshh Nayakkk" src="./assets/developer-badge.svg?v=4" width="180">
-
-<br>
-<sub>digital architect, retired from the hero — now the colophon.</sub>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/divyanshh69/SkillSync">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-skillsync-dark.svg?v=2" />
+          <img src="./assets/proj-skillsync-light.svg?v=2" width="100%" alt="SkillSync — Public repo. Career roadmap and skill-evidence tracker for students built with TypeScript, React, Tailwind CSS, Node.js, Express, Prisma, PostgreSQL, and Google Gemini API." />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/divyanshh69/CampusPulse">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-campuspulse-dark.svg?v=2" />
+          <img src="./assets/proj-campuspulse-light.svg?v=2" width="100%" alt="CampusPulse — Public repo. College club management platform built with TypeScript, React, Tailwind CSS, Node.js, Express, Prisma, PostgreSQL, JWT, and Zod." />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
-
----
-
-## 02 · Stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg?v=5">
-  <img alt="Technology stack: JavaScript, TypeScript, Python, C++, React, Node.js, Express.js, PostgreSQL" src="./assets/tech-stack-light.svg?v=5" width="100%">
-</picture>
-
-**Languages:** JavaScript · TypeScript · Python · C++ <br>
-**Frontend:** React <br>
-**Backend:** Node.js · Express.js <br>
-**Database:** PostgreSQL
-
----
-
-## 03 · Projects
-
-Public repositories are listed first so code can be inspected directly; selected private work is summarized below without exposing private code.
-
-### Public Repositories
-
-#### 03.01 · [SkillSync](https://github.com/divyanshh69/SkillSync)
-Full-stack career roadmap and skill-evidence tracker for students. Connects to public GitHub profiles via the GitHub REST API to detect repository technologies, maps them to competency roadmaps, dynamically computes a Next Best Step recommendation, and includes a Gemini-grounded career assistant.
-
-**Stack:** TypeScript · React · Tailwind CSS · Node.js · Express · Prisma · PostgreSQL · Google Gemini API
-
-#### 03.02 · [CampusPulse](https://github.com/divyanshh69/CampusPulse)
-Full-stack college club management platform supporting member directories, departments, event publishing and registrations, attendance tracking, task assignments, credit transactions, and notifications with JWT authentication.
-
-**Stack:** TypeScript · React · Tailwind CSS · Node.js · Express · Prisma · PostgreSQL · JWT · Zod
-
-### Selected Private Work
-
-#### 03.03 · MetroFlow-MAC
-A **macOS desktop audio application** focused on audio playback and a modern, focused listening experience.
-
-> 🔒 Private — available on request. Not linked to avoid exposing private code.
-
-#### 03.04 · DotCanvas
-An interactive **pointillism gallery** built with **React and TypeScript**, featuring custom particle animations and a generative visual experience.
-
-**Stack:** React · TypeScript
-
-> 🔒 Private — available on request.
-
-#### 03.05 · Recall AI
-A personal knowledge system exploring **AI-powered memory and information retrieval** — an ongoing research side project.
-
-> 🔒 Private — available on request.
-
-#### 03.06 · MadhuCare AI — SIH 2026
-A healthcare-focused project concept aimed at supporting early screening and improving healthcare accessibility in rural areas.
-
-**Focus:** AI · Healthcare · Accessibility
-
-> 🔒 Private — available on request.
-
----
-
-## 04 · Contribution
-
-No third-party statistics cards. Activity, repositories, and contributions are live on GitHub — what you see there is the source of truth.
 
 <details>
-<summary>🐍 Contribution Snake — animated activity</summary>
+<summary><strong>What's inside</strong></summary>
+
+<br />
+
+- **[SkillSync](https://github.com/divyanshh69/SkillSync)** — Career roadmap and skill-evidence tracker for students. Reads public GitHub profiles through the GitHub REST API to detect repository technologies, maps them to competency roadmaps, computes a "Next Best Step" recommendation, and includes a Gemini-grounded career assistant.
+  - Stack: TypeScript, React, Tailwind CSS, Node.js, Express, Prisma, PostgreSQL, Google Gemini API.
+- **[CampusPulse](https://github.com/divyanshh69/CampusPulse)** — College club management platform covering member directories, departments, event publishing and registrations, attendance tracking, task assignments, credit transactions, notifications, JWT authentication, and Zod validation.
+  - Stack: TypeScript, React, Tailwind CSS, Node.js, Express, Prisma, PostgreSQL, JWT, Zod.
+
+</details>
+
+### Selected private work
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/private-dark.svg?v=2" />
+  <img src="./assets/private-light.svg?v=2" width="100%" alt="Selected private work — MetroFlow-MAC, DotCanvas, Recall AI, and MadhuCare AI. All private, available on request." />
+</picture>
+
+</div>
+
+- **MetroFlow-MAC** — macOS desktop audio application focused on listening experience. *(Private, available on request)*
+- **DotCanvas** — Interactive pointillism gallery built with React and TypeScript, featuring custom particle animations. *(Private, available on request)*
+- **Recall AI** — Personal AI memory and information-retrieval research side project. *(Private, available on request)*
+- **MadhuCare AI** — Smart India Hackathon 2026 healthcare concept for early screening and rural healthcare access. *(Private, available on request)*
+
+<img src="./assets/divider.svg?v=2" width="100%" alt="" />
+
+## Contribution
+
+Activity, repositories, and contributions live on GitHub — no third-party stats cards.
+
+<details>
+<summary>Contribution snake</summary>
 
 <br />
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/divyanshh69/divyanshh69/output/github-contribution-grid-snake-dark.svg?v=1" />
-    <img src="https://raw.githubusercontent.com/divyanshh69/divyanshh69/output/github-contribution-grid-snake.svg?v=1" alt="GitHub contribution snake animation" />
+    <img src="https://raw.githubusercontent.com/divyanshh69/divyanshh69/output/github-contribution-grid-snake.svg?v=1" alt="GitHub contribution snake animation for divyanshh69" />
   </picture>
 </p>
 
@@ -134,34 +132,42 @@ No third-party statistics cards. Activity, repositories, and contributions are l
 
 </details>
 
----
+<img src="./assets/divider.svg?v=2" width="100%" alt="" />
 
-## 05 · Connect
+## Connect
 
 <p align="center">
-
-<a href="https://github.com/divyanshh69">
-  <img src="./assets/social-github.svg" width="190" alt="GitHub — divyanshh69"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/divyansh-nayak-703390370/">
-  <img src="./assets/social-linkedin.svg" width="190" alt="LinkedIn — Divyansh Nayak"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://divyansh-portfolio-dusky.vercel.app">
-  <img src="./assets/social-portfolio.svg" width="190" alt="Portfolio — Divyansh Nayak"/>
-</a>
-
+  <a href="https://github.com/divyanshh69">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg?v=2" />
+      <img src="./assets/btn-github-light.svg?v=2" width="180" alt="GitHub — github.com/divyanshh69" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/divyansh-nayak-703390370/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg?v=2" />
+      <img src="./assets/btn-linkedin-light.svg?v=2" width="180" alt="LinkedIn — Divyansh Nayak" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://divyansh-portfolio-dusky.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg?v=2" />
+      <img src="./assets/btn-portfolio-light.svg?v=2" width="180" alt="Portfolio — divyansh-portfolio-dusky.vercel.app" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:divyanshnayak713@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg?v=2" />
+      <img src="./assets/btn-email-light.svg?v=2" width="180" alt="Email — divyanshnayak713@gmail.com" />
+    </picture>
+  </a>
 </p>
 
----
+<br />
 
-## 06 · Colophon
-
-<div align="center">
-
-**The Editorial Engineer — Index 069** <br>
-*"Turning ideas into software."* <br>
-Code · Create · Innovate
-
-</div>
+<p align="center">
+  <sub>Better systems, bigger dreams. Small steps every day lead to big results.</sub>
+</p>

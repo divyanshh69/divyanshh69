@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Developer ID Card — Divyansh Nayak, Full-Stack &amp; Desktop Application Developer, Index 069. Discipline: Computer Science Engineering. Institution: Medi-Caps University. Location: Indore, India. Repository: github.com/divyanshh69.">
+  <title>Developer ID Card — Divyansh Nayak (light)</title>
+  <defs>
+    <clipPath id="idClip">
+      <rect x="0.5" y="0.5" width="899" height="399" rx="20" />
+    </clipPath>
+    <linearGradient id="idGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2F5BEA" />
+      <stop offset="100%" stop-color="#8B6CFF" />
+    </linearGradient>
+    <linearGradient id="idBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2F5BEA" />
+      <stop offset="100%" stop-color="#8B6CFF" />
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2F5BEA" stop-opacity="0" />
+      <stop offset="50%" stop-color="#2F5BEA" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#2F5BEA" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .t { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes orbit { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+      @keyframes sweep { 0% { transform: translateX(-320px) skewX(-18deg); } 55%, 100% { transform: translateX(1180px) skewX(-18deg); } }
+      .orbit { transform-origin: 146px 204px; animation: orbit 12s linear infinite; }
+      .pulse { animation: pulse 2.6s ease-in-out infinite; }
+      .sweep { animation: sweep 6s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .orbit, .pulse, .sweep { animation: none !important; }
+        .sweep { opacity: 0 !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#idClip)">
+    <rect width="900" height="400" fill="#FFFFFF" />
+    <rect x="0" y="0" width="900" height="4" fill="url(#idBar)" />
+
+    <!-- Soft vertical separator -->
+    <line x1="292" y1="36" x2="292" y2="364" stroke="#D3DBE8" stroke-width="1" />
+
+    <!-- Left: 069 orbiting index -->
+    <text x="146" y="78" class="t" font-size="11.5" font-weight="700" fill="#52617A" text-anchor="middle" letter-spacing="0.16em">INDEX</text>
+    <circle cx="146" cy="204" r="90" fill="none" stroke="#D3DBE8" stroke-width="1.5" />
+    <g class="orbit">
+      <circle cx="146" cy="204" r="90" fill="none" stroke="url(#idGrad)" stroke-width="3" stroke-linecap="round" stroke-dasharray="110 460" />
+    </g>
+    <circle cx="146" cy="204" r="76" fill="#F0F3F9" stroke="#D3DBE8" stroke-width="1" />
+    <text x="146" y="224" class="t" font-size="56" font-weight="800" fill="url(#idGrad)" text-anchor="middle" letter-spacing="-0.03em">069</text>
+    <text x="146" y="340" class="t" font-size="11.5" font-weight="600" fill="#52617A" text-anchor="middle" letter-spacing="0.06em">@divyanshh69</text>
+
+    <!-- Right: identity & metadata -->
+    <text x="330" y="64" class="t" font-size="11.5" font-weight="700" fill="#2F5BEA" letter-spacing="0.14em">DEVELOPER ID</text>
+    <text x="330" y="108" class="t" font-size="38" font-weight="700" fill="#0E1A2E" letter-spacing="-0.02em">Divyansh Nayak</text>
+    <text x="330" y="138" class="t" font-size="16" font-weight="500" fill="#52617A">Full-Stack &amp; Desktop Application Developer</text>
+
+    <!-- Internship pill -->
+    <rect x="330" y="156" width="182" height="28" rx="14" fill="rgba(5,150,105,0.09)" stroke="rgba(5,150,105,0.28)" stroke-width="1" />
+    <circle cx="346" cy="170" r="4" fill="#059669" class="pulse" />
+    <text x="358" y="175" class="t" font-size="12.5" font-weight="600" fill="#0E1A2E">Open to internships</text>
+
+    <line x1="330" y1="204" x2="860" y2="204" stroke="#D3DBE8" stroke-width="1" />
+
+    <!-- Metadata grid -->
+    <text x="330" y="232" class="t" font-size="10.5" font-weight="700" fill="#52617A" letter-spacing="0.12em">DISCIPLINE</text>
+    <text x="330" y="253" class="t" font-size="14.5" font-weight="600" fill="#0E1A2E">Computer Science Engineering</text>
+
+    <text x="610" y="232" class="t" font-size="10.5" font-weight="700" fill="#52617A" letter-spacing="0.12em">INSTITUTION</text>
+    <text x="610" y="253" class="t" font-size="14.5" font-weight="600" fill="#0E1A2E">Medi-Caps University</text>
+
+    <text x="330" y="294" class="t" font-size="10.5" font-weight="700" fill="#52617A" letter-spacing="0.12em">LOCATION</text>
+    <text x="330" y="315" class="t" font-size="14.5" font-weight="600" fill="#0E1A2E">Indore, India</text>
+
+    <text x="610" y="294" class="t" font-size="10.5" font-weight="700" fill="#52617A" letter-spacing="0.12em">REPOSITORY</text>
+    <text x="610" y="315" class="t" font-size="14.5" font-weight="600" fill="#0E1A2E">github.com/divyanshh69</text>
+
+    <line x1="330" y1="336" x2="860" y2="336" stroke="#D3DBE8" stroke-width="1" />
+    <text x="330" y="362" class="t" font-size="12.5" font-weight="500" fill="#52617A" letter-spacing="0.06em">Code  ·  Build  ·  Learn  ·  Grow</text>
+
+    <!-- Soft sweeping highlight -->
+    <rect x="0" y="0" width="180" height="400" fill="url(#sweepGrad)" class="sweep" />
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="399" rx="20" fill="none" stroke="#D3DBE8" stroke-width="1" />
+</svg>
